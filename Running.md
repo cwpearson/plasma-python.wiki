@@ -1,6 +1,8 @@
 # Running
 
-## A Simple Test
+## Blue Waters
+
+### Single-Node Test
 
 Get an interactive node
 
@@ -13,7 +15,7 @@ Use a supported version of python for Tensorflow
 
     aprun -b -n1 -- bwpy-environ -- python-mpi test.py
 
-## A test with MPI
+### Learning
 
 Get 4 interactive nodes
 
@@ -24,4 +26,4 @@ Use a supported version of python for Tensorflow
     module load bwpy/0.3.2
     module load bwpy-mpi
 
-    aprun -b -n1 -- bwpy-environ -- python-mpi
+    aprun -b -n1 -- bwpy-environ -- python-mpi ...
