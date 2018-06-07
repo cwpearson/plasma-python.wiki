@@ -2,6 +2,10 @@
 
 ## Blue Waters
 
+### Getting the data:
+
+The data is available at the `Princeton TIGRESS FRNN` Globus Endpoint
+
 ### Single-Node Test
 
 Get an interactive node
