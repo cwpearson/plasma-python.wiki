@@ -36,6 +36,8 @@ Get 4 interactive nodes
 
     qsub -I -l nodes=4:ppn=16:xk -l walltime=00:30:00
 
-One of the tests doesn't work in Python 3.5. Unsure whether this really a problem yet.
+Even though one test didn't work in python3.5, try python3.5.
+
+    module load bwpy bwpy-mpi
 
     aprun -b -n1 -- bwpy-environ -- python-mpi learn.py
