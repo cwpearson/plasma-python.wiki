@@ -23,6 +23,13 @@ One of the tests doesn't work in Python 3.5. Unsure whether this really a proble
 
 The data is available at the `Princeton TIGRESS FRNN` Globus Endpoint
 
+Modify `examples/conf.yaml` to aim at whereever you put the data. For example, if the data is in `~/plasma-data`, then:
+
+    fs_path: '/mnt/a/u/sciteam'
+    paths.signal_prepath: '/plasma-data/signal_data/'
+    paths.shot_list_dir: '/plasma-data/shot_lists/'
+
+
 ### Learning
 
 Get 4 interactive nodes
