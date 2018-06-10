@@ -10,9 +10,7 @@ Then `python setup.py install` `xgboost` somewhere, and retry doing
 
 # Blue Waters
 
-`module load python` does not seem sufficient. instead:
-
-    module load bwpy bwpy-mpi
+    module load bwpy
 
 Edit setup.py to remove the check for mpicc, seems just to be a proxy to check that mpi is installed
 
