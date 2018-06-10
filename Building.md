@@ -14,4 +14,7 @@ Then `python setup.py install` `xgboost` somewhere, and retry doing
 
 Edit setup.py to remove the check for mpicc, seems just to be a proxy to check that mpi is installed
 
-    bwpy-environ -- python setup.py install
+Create a local path for it to be installed to
+
+    mkdir -p ~/pypath/lib/python
+    bwpy-environ -- python setup.py install --home=$HOME/pypath
