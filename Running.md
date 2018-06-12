@@ -2,7 +2,9 @@
 
 ## Blue Waters
 
+### Get a python REPL on Blue Waters compute node
 
+    aprun -b -n1 -- bwpy-environ -- python -c "import code;code.interact()"
 
 ### Single-Node Test
 
