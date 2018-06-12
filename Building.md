@@ -14,6 +14,10 @@ Then `python setup.py install` `xgboost` somewhere, and retry doing
 
 Edit setup.py to remove the check for mpicc, seems just to be a proxy to check that mpi is installed
 
+We want to install to a local path, I did it through PYTHONPATH. This is in my `~/.bashrc`
+
+    export PYTHONPATH="$PPYTHONPATH:$HOME/pypath/lib/python"
+
 Create a local path for it to be installed to
 
     mkdir -p ~/pypath/lib/python
